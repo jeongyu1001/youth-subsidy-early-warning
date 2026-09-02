@@ -1,0 +1,30 @@
+# 원본·파생 데이터 (용량·재배포 범위 문제로 저장소에 포함하지 않음)
+Data/
+Data_*/
+*.npy
+*.npz
+국고보조사업_원본_*.csv
+전체사업_코퍼스.csv
+사업마스터_공모.csv
+
+# 파이썬
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# 환경변수·비밀값
+.env
+*.key
+
+# OS·에디터
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 임시
+*.bak
+*.tmp
+*.log

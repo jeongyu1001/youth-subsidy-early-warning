@@ -1,0 +1,12 @@
+# 파이프라인 실행에 필요한 패키지 (Python 3.11 기준)
+pandas
+numpy
+scipy
+scikit-learn
+sentence-transformers   # KURE-v1 / KR-SBERT 임베딩
+torch
+rank-bm25               # 어휘 기반 비교군(BM25)
+openpyxl                # 라벨링 시트(xlsx) 입출력
+matplotlib              # 시각물
+networkx                # 사업쌍 유사도 그래프
+hdbscan                 # 비교 실험용(초기 군집 방식)
